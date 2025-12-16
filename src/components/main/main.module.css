@@ -1,0 +1,52 @@
+.main {
+    width: 700px;
+    min-height: 400px;
+    background-color: black;
+    border-top: 1px solid white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-container {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.input {
+    font-size: 1.5rem;
+}
+
+.button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 10px;
+}
+
+.button:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.list-field {
+    margin-top: 30px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.list-item {
+    list-style-type: none;
+    padding: 0;
+    background-color: gray;
+    border-top: 1px solid white;
+    margin-top: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
